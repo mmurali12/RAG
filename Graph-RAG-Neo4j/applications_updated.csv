@@ -1,0 +1,6 @@
+application_id,application_name,business_unit,owner_team,internet_facing
+APP001,Customer Portal,Retail Banking,Digital Banking Team,True
+APP002,Loan Portal,Retail Banking,Lending Team,True
+APP003,HR System,Corporate,HR Tech Team,False
+APP004,Payments Gateway,Payments,Payments Team,True
+APP005,Admin Console,Infrastructure,Platform Team,False

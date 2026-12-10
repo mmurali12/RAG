@@ -1,0 +1,6 @@
+repository,gitlab_project_id,language,owner,team,application_id
+customer-portal-api,1026,Java,Murali,Digital Banking Team,APP001
+customer-portal-ui,1027,React,Aravind,Digital Banking Team,APP001
+loan-api,1030,Java,Karthick,Lending Team,APP002
+payments-api,1040,Java,Prabhu,Payments Team,APP004
+hr-api,1050,Python,Kannan,HR Tech Team,APP003

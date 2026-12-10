@@ -1,0 +1,6 @@
+irn,vulnerability_id,assigned_to,state,sla_days
+IRN-55375,VULN-1001,Murali,Open,30
+IRN-55376,VULN-1002,Karthick,Open,30
+IRN-55377,VULN-1003,Prabhu,In Progress,60
+IRN-55378,VULN-1004,Aravind,Open,90
+IRN-55379,VULN-1005,Kannan,Open,60

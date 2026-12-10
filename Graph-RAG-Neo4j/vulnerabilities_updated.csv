@@ -1,0 +1,6 @@
+vulnerability_id,title,cve,severity,repository,status
+VULN-1001,Log4Shell,CVE-2021-44228,Critical,customer-portal-api,Still Detected
+VULN-1002,SQL Injection,CVE-2024-10001,Critical,loan-api,Still Detected
+VULN-1003,Hardcoded Secret,CVE-2024-55555,High,payments-api,Open
+VULN-1004,Cross Site Scripting,CVE-2025-20001,Medium,customer-portal-ui,Open
+VULN-1005,SSRF,CVE-2024-30001,High,hr-api,Open
